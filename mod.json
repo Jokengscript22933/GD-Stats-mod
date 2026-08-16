@@ -1,0 +1,21 @@
+{
+    "geode": "3.0.0",
+    "version": "v1.0.0",
+    "id": "com.yourname.statsoverlay",
+    "name": "Stats Overlay",
+    "developer": "YourName",
+    "description": "Показывает статистику попытки в реальном времени: прыжки, время, номер попытки",
+    "gd": {
+        "win": "2.2074",
+        "android": "2.2074",
+        "mac": "2.2074"
+    },
+    "early-load": false,
+    "dependencies": [
+        {
+            "id": "geode.loader",
+            "version": ">=3.0.0",
+            "importance": "required"
+        }
+    ]
+}
